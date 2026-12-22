@@ -1,55 +1,9 @@
-# Samay Nandan
+### Samay Nandan
 
-**Principal Systems Architect & Technical Lead · Team Lead – MERN & AI**  
-Chandigarh Tricity, India · Open to Remote / Hybrid
+Building distributed systems, real-time telemetry pipelines, and production AI tooling out of Chandigarh.
 
-Six years of end-to-end engineering ownership across distributed architectures, full-stack product delivery, and production AI pipelines. Directing cross-functional squads of 12+ developers, QA, and DevOps engineers across six international markets (**Australia, United States, Canada, United Kingdom, UAE, Germany**).
+Mostly focused on the unglamorous parts that keep software alive in production: message-broker reliability, offline-first sync, query performance, clean system boundaries, and turning messy workflows into boring, predictable code.
 
----
+**Day-to-day stack:** `TypeScript` · `Node.js` · `NestJS` · `Next.js` · `Electron` · `PostgreSQL` · `Redis` · `RabbitMQ` · `Docker` · `AWS`
 
-### Engineering Focus
-
-- **Distributed Systems & Telemetry** — On-premise high-availability architectures, TCP/serial hardware ingestion, `RabbitMQ` / `BullMQ` message brokering, distributed `Redis` caching, `Socket.IO` gateways, and self-updating `Electron.js` / `React Native` clients.
-- **Generative & Agentic AI** — Multi-agent task routing with function-calling LLMs (`-40%` pipeline latency), vector-embedding RAG pipelines with sub-second retrieval, and speech AI workflows (`AssemblyAI`, `ElevenLabs`, `OpenAI`, `Perplexity API`).
-- **Delivery Governance** — Phased estimation, paid proofs of concept on technical unknowns, licensing and GDPR compliance boundaries, Dockerized CI/CD (`GitHub Actions`, `Jenkins`, `AWS`, `Nginx`, `PM2`), and production root-cause triage.
-
----
-
-### Selected Production Systems
-
-| System | Domain & Market | Architecture & Verified Outcome |
-| --- | --- | --- |
-| [**SmartCaller**](https://www.smartcaller.com.au/) | Healthcare IoT · Australia | On-premise life-safety nurse-call & alarm telemetry (`NestJS`, `RabbitMQ`, `Electron.js`, `React Native`, `PostgreSQL`, `Prometheus/Grafana`). Sub-second alert failover with zero offline message loss. |
-| [**PodAgain**](https://info.podagain.ai) | GenAI & Speech | Autonomous pipeline converting podcast archives into host-voiced episodes (`Node.js`, `AssemblyAI`, `ElevenLabs`, `OpenAI`). |
-| [**TruGamer**](https://trugamer.com) | Gaming Data | High-throughput multi-source data sync with distributed `Redis` caching and `Perplexity` conversational search over `PostgreSQL`. |
-| **Group Hotel Booking** | Travel & ERP · CA / UAE | Supplier quoting workflow integrated with `Odoo` ERP (`Next.js`, `Node.js`, `Hetzner/PM2`). Resolved weekly 4 GB Node heap OOM crashes, rotated 5.8 GB logs, and traced 7 dropped suppliers. |
-| **Global Restaurant Directory** | Hospitality · UK Launch | `PostGIS` trigram geo-search (`4,260` listings) reverse-proxied into WordPress via `Apache` on `GCP` after mitigating Google Places licensing exposure pre-build. |
-| **AWS Amplify Forensics** | Cloud & DevOps · AWS CDK | Isolated an AWS-documented webhook token defect after 20 consecutive CloudFormation rollbacks across 8 days using minimal CLI probe templates. |
-| **Privacy-First AI SaaS** | GDPR Architecture · Germany | Multi-tenant EU-residency AI drafting blueprint with pre-inference pseudonymisation, `PostgreSQL` Row-Level Security (RLS), and `pgvector`. |
-
----
-
-### Track Record & Impact
-
-- **Team Lead – MERN & AI** · *Eminence Technology, Mohali* (`Jul 2024 – Present`) — Lead 12+ engineer squads across concurrent international platforms; architected SmartCaller, Agentic AI workflows (`-40%` latency), RAG search, PodAgain, and TruGamer.
-- **MERN Stack Developer** · *Eminence Technology, Mohali* (`Aug 2022 – Jun 2024`) — Boosted search throughput by `40%` by fixing distributed sync bottlenecks and OOM crashes; cut pre-release defects by `30%` via Dockerized `GitHub Actions` CI/CD on `AWS EC2`.
-- **Software Engineer** · *GeekyBones, Mohali* (`Mar 2021 – Jul 2022`) — Delivered `Multi-Choice` (`+35%` PostgreSQL query speed via `TypeORM`), `Goliath` headless CMS (`90+` Lighthouse on `Next.js`/`GraphQL`/`DynamoDB`), and `Unova` QR/barcode inventory telemetry.
-
----
-
-### Production Stack
-
-| Layer | Technologies |
-| --- | --- |
-| **AI & Speech** | Agentic Workflows · Multi-Agent Routing · RAG & Vector Embeddings · OpenAI · Perplexity API · AssemblyAI · ElevenLabs · Claude Code |
-| **Backend & Messaging** | Node.js · NestJS · Express.js · Fastify · TypeScript · RabbitMQ · BullMQ · Redis · Socket.IO · GraphQL · REST APIs |
-| **Clients & Interfaces** | React · Next.js · Electron.js · React Native · Astro · Redux Toolkit · Tailwind CSS |
-| **Data, Cloud & Ops** | PostgreSQL · PostGIS · pgvector · MongoDB · DynamoDB · Prisma · TypeORM · AWS (EC2, ECS, ECR, S3, Amplify, SES, CloudWatch) · GCP · Hetzner · Docker · GitHub Actions · Jenkins · PM2 · Nginx · Prometheus · Grafana |
-
----
-
-### Credentials & Contact
-
-- **Education:** Bachelor of Arts (BA) — DAV College, Chandigarh (`2021`)
-- **Leadership:** National Cadet Corps (NCC) — ‘B’ & ‘C’ Certificates, Alpha Grade
-- **Direct Contact:** [samaynandan@gmail.com](mailto:samaynandan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samay-nandan) · [GitHub](https://github.com/Samay-Nandan)
+[LinkedIn](https://www.linkedin.com/in/samay-nandan) · [samaynandan@gmail.com](mailto:samaynandan@gmail.com)
